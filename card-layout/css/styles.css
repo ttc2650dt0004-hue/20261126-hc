@@ -1,0 +1,247 @@
+@charset "UTF-8";
+
+/* ====================
+  基本設定
+==================== */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* ====================
+  全体スタイル
+==================== */
+
+body {
+    color: #222;
+    background-color: #fff;
+}
+
+/* ====================
+  ヘッダー
+==================== */
+header {
+    background-color: #f2f2f2;
+    padding: 0 0 60px;
+    text-align: center;
+    width: 100%;
+}
+
+/* ロゴ */
+.logo {
+    background-color: #fff;
+    padding: 20px 0;
+    font-size: 36px;
+    font-weight: bold;
+    margin-bottom: 80px;
+}
+
+/* コピー全体 */
+.copy {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* コピー見出し */
+.copy h1 {
+    font-size: 36px;
+    font-weight: bold;
+    color: #000;
+    margin-bottom: 32px;
+    line-height: 1.4;
+}
+
+/* コピー本文 */
+.copy p {
+  font-size: 16px;    /* 文字サイズ */
+  color: #000;        /* 文字色 */
+  line-height: 1.75;  /* 行間 */
+  margin-bottom: 5px; /* 下余白 */
+}
+
+/* ====================
+  メインセクション
+==================== */
+
+section {
+    max-width: 1200px;
+    margin: 150px auto;
+}
+
+/* セクション見出し */
+section h2 {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+/* セクション補足ラベル */
+section-label {
+    font-size: 18px;    /* 文字サイズ */
+    color: #666;        /* 補足用文字色 */
+    margin-bottom: 10px;/* 下余白 */
+}
+
+/* セクションタイトル */
+    .section-title {
+        font-size: 28px;
+        font-weight: bold;
+        color: #000;
+    }
+
+/* ====================
+  ボタン
+==================== */
+
+.btn-detail {
+    border: 2px solid #1571da;
+    background-color: #fff;
+    color: #1571da;
+    display: block;
+    width: 180px;
+    height: 50px;
+    margin: 40px auto 0;
+    padding: 0 40px;
+    border-radius: 4px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor:pointer;
+}
+
+/* ボタンホバー時 */
+.btn-detail:hover {
+    background-color: #f0f7ff;
+}
+
+/* ====================
+  特徴セクション
+==================== */
+.reason-cards {
+    display: flex;
+    gap: 30px;
+    margin-bottom: 40px;
+    justify-content: center;
+}
+
+/* 理由カード */
+.card-reason {
+  background: url("https://placehold.jp/9197ee/ffffff/400x300.png?text=bg-img") center top / cover no-repeat;
+  width: 380px;           /* 横幅 */
+  min-height: 280px;      /* 最低高さ */
+  padding: 20px 0;        /* 上下余白 */
+  border-radius: 0;       /* 角丸なし */
+  display: flex; 
+  flex-direction: column; /* 縦並び */
+  gap: 54px;              /* 要素間隔 */
+  align-items: center;    /* 横中央 */
+  justify-content: center;/* 縦中央 */
+  text-align: center;     /* 文字中央 */
+}
+
+/* 番号 */
+.card-reason-number {
+    font-size: 60px;
+    font-weight: bold;
+    color: #999;
+}
+/* 英字ラベル */
+.card-reason-label {
+    font-size: 12px;
+    color: #999;
+}
+
+/* 説明文 */
+.card-reason-text {
+    font-size: 18px;
+    color: #000;
+    font-weight: bold;
+    line-height: 1.5;
+}
+
+/* ====================
+  機能カード
+==================== */
+.func-cards {
+  display: flex;       /* 横並び */
+  flex-wrap: wrap;     /* 折り返し */
+  gap: 50px 30px;      /* 行・列間隔 */
+  margin-bottom: 40px; /* 下余白 */
+}
+
+/* 機能カード */
+.card-func {
+  background: #f2f2f2; /* 背景色 */
+  display: flex;       /* 横並び */
+  gap: 30px;           /* 要素間隔 */
+  align-items: center; /* 縦中央 */
+}
+
+/* アイコン */
+.card-func.small {
+    width: 130px;
+    height: 130px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+/* テキスト領域 */
+.card-func-text {
+    flex: 1;
+}
+
+/* 機能タイトル */
+.card-func-text h3{
+    font-size: 20px;
+    color: #1571da;
+    margin-bottom: 18px;
+}
+
+/* 機能説明 */
+.card-func-text p {
+    line-height: 1.75;
+    
+}
+
+/* 大サイズカード */
+.card-func.large {
+  width: 565px;       /* 横幅 */
+  padding: 30px 40px; /* 内側余白 */
+}
+
+/* 小サイズカード */
+.card-func.small {
+  width: 366px; /* 横幅 */
+  padding: 40px;/* 内側余白 */
+}
+
+/* 小サイズ用アイコン */
+.card-func.small .card-func-icon {
+    width: 100px;
+    height: 100px;
+}
+
+/* テキスト領域 */
+.card-func-text {
+  flex: 1;
+   /* 残り幅を使用 */
+}
+
+/* 機能タイトル */
+.card-func-text h3 {
+    font-size: 20px;
+    color: #1571da;
+    font-weight: bold;
+    margin-bottom: 18px;
+}
+ /* ====================
+       フッター
+==================== */
+
+footer {
+    background-color: #222;
+    color: #fff;
+    text-align: center;
+    padding: 40px 20px;
+    font-size: 14px;
+}
